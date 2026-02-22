@@ -1,0 +1,10 @@
+.about{
+    background: black;
+    border-radius:0.5rem;
+}
+
+
+.card{
+    background: black;
+    border-bottom:8px solid yellowgreen;
+    }
